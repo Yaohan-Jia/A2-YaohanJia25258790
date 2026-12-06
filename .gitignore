@@ -1,0 +1,14 @@
+# compiled output
+bin/
+*.class
+
+# files produced when the program runs
+run-output.txt
+park-backup.txt
+park-damaged.txt
+
+# editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
