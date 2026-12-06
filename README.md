@@ -17,8 +17,6 @@ javac -encoding UTF-8 -d bin src/*.java
 java -cp bin AssignmentTwo
 ```
 
-Written for JDK 8 and using only the classes covered in Modules 3-6 (`java.util`,
-`java.io`, `java.util.concurrent`). No external libraries and no lambda expressions.
 
 ## Classes
 
